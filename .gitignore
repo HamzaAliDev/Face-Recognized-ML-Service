@@ -1,0 +1,32 @@
+
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+
+
+# Virtual environment
+venv/
+
+# Uploaded and processed images
+uploads/
+processed/
+
+processed_videos/
+video_uploads/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
